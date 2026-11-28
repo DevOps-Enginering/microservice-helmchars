@@ -15,9 +15,9 @@ spec:
     helm:
       parameters:
         - name: api.adminAccount.passwordHash
-          value: "$$2y$$10$$GeMd2gLHaRU1It7mYcaOp.CrcEizZA6GDSiA8cEeUAYKApqnPoVWC"
+          value: "$$2y$$10$$v1VNlHbXL51xV.4Ba9UVXOSa/5VUe84UwwUrc7Qcp./yml1p4lSHy"
         - name: api.adminAccount.tokenSigningKey
-          value: "1nOOlPfrLLyR4NZt3oeuCgdzXejgelum"
+          value: "zMtPFXGv4wfneb3lnUhomw8XTsO2kwxM"
         - name: crds.install
           value: "true"
   syncPolicy:
